@@ -84,7 +84,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Salão de festas em Cascadura, Rio de Janeiro. Espaço amplo, som e iluminação inclusos e equipe própria.",
       },
       { name: "author", content: "Espaço Lounge" },
-      { property: "og:title", content: "Espaço Lounge — Salão de Festas" },
+{
+  name: "google-site-verification",
+  content: "6ql6QkImUk0KVUtdoqpsQM6JVw996Q-1QTDPyrIeGII",
+},
+{ property: "og:title", content: "Espaço Lounge — Salão de Festas" }
       {
         property: "og:description",
         content: "Salão de festas em Cascadura, RJ. Estrutura completa para a sua comemoração.",
