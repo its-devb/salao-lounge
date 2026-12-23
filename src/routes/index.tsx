@@ -18,9 +18,14 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "Espaço Lounge | Salão de festas em Cascadura, Rio de Janeiro" },
       {
+
         name: "description",
         content:
           "Salão de festas em Cascadura com paredes brancas, som e iluminação inclusos e equipe própria. Aniversário, casamento, formatura e chá revelação. Chame no WhatsApp.",
+      },
+      {
+        name: "google-site-verification",
+        content: "6ql6QkImUk0KVUtdoqpsQM6JVw996Q-1QTDPyrIeGII",
       },
       { property: "og:title", content: "Espaço Lounge | Salão de festas em Cascadura" },
       {
